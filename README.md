@@ -1,6 +1,6 @@
 # Tempo
 
-Tempo regroupe les tâches, les achats et les remboursements. Les listes sont vides à la première ouverture.
+Tempo regroupe les tâches, les achats, les remboursements et les entraînements. Les listes sont vides à la première ouverture.
 
 ## Première utilisation
 
@@ -10,7 +10,7 @@ Sur iPhone, ouvre le site dans Safari. Pour l’utiliser depuis l’écran d’a
 
 ## Sous-catégories
 
-Chaque rubrique possède ses propres sous-catégories. Dans Tâches, Achats ou Argent, appuie sur « Créer une sous-catégorie ». Quand tu en as déjà, utilise « Créer » pour en ajouter une autre ou « Gérer » pour changer un nom. Tu peux aussi en créer une en remplissant une fiche.
+Chaque rubrique possède ses propres sous-catégories. Dans Tâches, Achats, Argent ou Sport, appuie sur « Créer une sous-catégorie ». Quand tu en as déjà, utilise « Créer » pour en ajouter une autre ou « Gérer » pour changer un nom. Tu peux aussi en créer une en remplissant une fiche.
 
 Choisis une sous-catégorie pour filtrer la liste, les budgets et les soldes. Les nouveaux éléments reprennent ce choix. Ouvre une fiche pour la déplacer. Dans Argent, utilise le crayon à côté du montant. « Toutes » réaffiche la rubrique entière.
 
@@ -23,6 +23,14 @@ Les anciennes entrées apparaissent dans « Sans catégorie ». Supprimer une so
 - Dans Argent, choisis « On me doit » ou « Je dois ». Utilise le même nom pour regrouper les opérations d’une personne. Ajoute un motif si tu veux distinguer plusieurs montants.
 - Pour chaque opération, « Remboursement » enregistre un paiement partiel ou intégral. Tu peux annuler un paiement erroné dans l’historique.
 - Le solde net correspond aux montants à recevoir diminués des montants à payer après remboursements. Un solde nul peut recouvrir des montants encore en cours.
+
+## Sport
+
+Ouvre Sport puis Échauffements pour enregistrer une routine. Tu peux aussi en créer une en préparant une séance. Écris une étape par ligne avec tes distances, tes temps ou tes récupérations. Tu peux regrouper tes fiches par sous-catégorie.
+
+Dans Séances, indique un nom, une date si tu veux, puis choisis ton échauffement. Chaque séance reçoit une copie indépendante. Modifier ou supprimer le modèle laisse cette copie intacte.
+
+Coche les étapes au fur et à mesure. Utilise Modifier pour noter tes résultats. « Terminer la séance » la range dans Historique, où tu peux la rouvrir ou la reprendre pour une autre date avec les cases décochées et de nouveaux résultats à remplir.
 
 ## Sauvegarde et transfert
 

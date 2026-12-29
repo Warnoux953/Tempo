@@ -1,4 +1,4 @@
-const cacheName="tempo-lists-1019f7252cba4ed";
+const cacheName="tempo-lists-309d36e0c580eb0";
 const files=["./","./index.html","./app.webmanifest","./tempo-180.png","./tempo-192.png","./tempo-512.png"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const store=await caches.open(cacheName);
