@@ -1,4 +1,4 @@
-const cacheName="tempo-lists-8d3c6536eae9704";
+const cacheName="tempo-lists-1019f7252cba4ed";
 const files=["./","./index.html","./app.webmanifest","./tempo-180.png","./tempo-192.png","./tempo-512.png"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const store=await caches.open(cacheName);
@@ -15,7 +15,7 @@ self.addEventListener("fetch",e=>{
  e.respondWith((async()=>{
   const store=await caches.open(cacheName);
   if(e.request.mode==="navigate"){
-   try{const response=await fetch(e.request);if(response.ok)return response}catch{}
+   try{const response=await fetch(e.request,{cache:"no-cache"});if(response.ok)return response}catch{}
    return await store.match(new URL("./index.html",self.registration.scope)) || Response.error();
   }
   return (await store.match(e.request))||fetch(e.request);

@@ -8,6 +8,14 @@ Ouvre le lien de l’application dans ton navigateur, puis saisis ton code perso
 
 Sur iPhone, ouvre le site dans Safari. Pour l’utiliser depuis l’écran d’accueil, choisis Partager puis Sur l’écran d’accueil. Lance ensuite Tempo depuis cette icône avant de commencer à remplir tes listes.
 
+## Sous-catégories
+
+Chaque rubrique possède ses propres sous-catégories. Dans Tâches, Achats ou Argent, appuie sur « Créer une sous-catégorie ». Quand tu en as déjà, utilise « Créer » pour en ajouter une autre ou « Gérer » pour changer un nom. Tu peux aussi en créer une en remplissant une fiche.
+
+Choisis une sous-catégorie pour filtrer la liste, les budgets et les soldes. Les nouveaux éléments reprennent ce choix. Ouvre une fiche pour la déplacer. Dans Argent, utilise le crayon à côté du montant. « Toutes » réaffiche la rubrique entière.
+
+Les anciennes entrées apparaissent dans « Sans catégorie ». Supprimer une sous-catégorie y replace ses éléments en conservant les remboursements. Les sous-catégories sont incluses dans les sauvegardes et les transferts.
+
 ## Listes et argent
 
 - Dans Tâches, coche une tâche terminée. Tu peux la rouvrir dans Terminées.
