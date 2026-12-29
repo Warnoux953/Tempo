@@ -1,2 +1,31 @@
 # Tempo
-Tempo · Tâches, achats et remboursements. Stockage local chiffré.
+
+Tempo regroupe les tâches, les achats et les remboursements. Les listes sont vides à la première ouverture.
+
+## Première utilisation
+
+Ouvre le lien de l’application dans ton navigateur, puis saisis ton code personnel. Le code se conserve séparément. Active la mémorisation uniquement sur un appareil personnel. Dans les réglages, « Verrouiller et oublier le code » désactive l’ouverture automatique sur ce navigateur.
+
+Sur iPhone, ouvre le site dans Safari. Pour l’utiliser depuis l’écran d’accueil, choisis Partager puis Sur l’écran d’accueil. Lance ensuite Tempo depuis cette icône avant de commencer à remplir tes listes.
+
+## Listes et argent
+
+- Dans Tâches, coche une tâche terminée. Tu peux la rouvrir dans Terminées.
+- Dans Achats, les prix sont facultatifs. Les articles cochés quittent le budget prévu.
+- Dans Argent, choisis « On me doit » ou « Je dois ». Utilise le même nom pour regrouper les opérations d’une personne. Ajoute un motif si tu veux distinguer plusieurs montants.
+- Pour chaque opération, « Remboursement » enregistre un paiement partiel ou intégral. Tu peux annuler un paiement erroné dans l’historique.
+- Le solde net correspond aux montants à recevoir diminués des montants à payer après remboursements. Un solde nul peut recouvrir des montants encore en cours.
+
+## Sauvegarde et transfert
+
+Le navigateur conserve les listes chiffrées sur l’appareil. Fermer une fenêtre privée, effacer le stockage du site ou changer de navigateur peut faire perdre l’accès à cette copie.
+
+Dans Réglages, exporte une sauvegarde avant de changer d’appareil ou de supprimer tes données. Importe-la sur l’autre appareil avec le même code. Pour les petites listes, le site permet aussi de transférer une copie par QR code. Garde ton code et tes sauvegardes séparément.
+
+Chaque appareil conserve ses modifications. Un import remplace les listes après confirmation. Pense à sauvegarder ce qui se trouve déjà sur l’appareil de destination.
+
+## GitHub Pages
+
+Place les fichiers de cette archive à la racine du dépôt. Le fichier index.html doit être à la racine de la branche publiée. Sélectionne la branche main et le dossier / (root) dans Settings → Pages → Deploy from a branch, puis enregistre. Ouvre ensuite l’adresse indiquée par Pages.
+
+Le dépôt contient le chargeur et l’application chiffrée. Garde le code personnel et tes sauvegardes hors du dépôt.
