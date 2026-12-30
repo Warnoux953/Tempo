@@ -1,6 +1,6 @@
 # Tempo
 
-Tempo regroupe les tâches, les achats, les remboursements et les entraînements. Les listes sont vides à la première ouverture.
+Tempo regroupe les tâches, les achats, les remboursements et les entraînements. Un modèle d’échauffement est disponible dans Sport. Les autres listes sont vides à la première ouverture.
 
 ## Première utilisation
 
