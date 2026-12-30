@@ -1,4 +1,4 @@
-const cacheName="tempo-lists-ea0370ce629887d";
+const cacheName="tempo-lists-a428afdc1e0e5aa";
 const files=["./","./index.html","./app.webmanifest","./tempo-180.png","./tempo-192.png","./tempo-512.png"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const store=await caches.open(cacheName);
@@ -19,5 +19,16 @@ self.addEventListener("fetch",e=>{
    return await store.match(new URL("./index.html",self.registration.scope)) || Response.error();
   }
   return (await store.match(e.request))||fetch(e.request);
+ })());
+});
+
+self.addEventListener("notificationclick",e=>{
+ e.notification.close();
+ e.waitUntil((async()=>{
+  const base=self.registration.scope;
+  const windows=await self.clients.matchAll({type:"window",includeUncontrolled:true});
+  const tab=windows.find(c=>c.url.startsWith(base));
+  if(tab){await tab.focus();tab.postMessage("tempo-show-reminders");return}
+  await self.clients.openWindow(new URL("./#rappels",base).href);
  })());
 });
